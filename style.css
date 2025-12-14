@@ -1,0 +1,118 @@
+/* Reset & Fonts */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f6f8ff, #e0e7ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+/* Meme Card */
+.meme-card {
+  background: linear-gradient(145deg, #ffffff, #f1f3ff);
+  border-radius: 20px;
+  padding: 30px 25px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.meme-card:hover {
+  transform: translateY(-5px);
+}
+
+.meme-card h1 {
+  font-size: 1.6rem;
+  color: #6C63FF;
+  margin-bottom: 18px;
+}
+
+.meme-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.source {
+  display: block;
+  margin-top: 15px;
+  font-size: 0.8rem;
+  color: #777;
+  font-style: italic;
+}
+
+/* Button Group */
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+button, a {
+  padding: 14px 20px;
+  font-size: 1rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+#shareBtn {
+  background: #6C63FF;
+  color: #fff;
+}
+
+#shareBtn:hover {
+  background: #5952cc;
+}
+
+#whatsappBtn {
+  background: #25D366;
+  color: #fff;
+}
+
+#whatsappBtn:hover {
+  background: #1ebe57;
+}
+
+#downloadBtn {
+  background: #ff6584;
+  color: #fff;
+}
+
+#downloadBtn:hover {
+  background: #e55070;
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+  .button-group {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  button, a {
+    flex: 1;
+  }
+
+  button:not(:last-child), a:not(:last-child) {
+    margin-right: 10px;
+  }
+}
